@@ -2,6 +2,8 @@
 
 Windows x64 桌面端。画面由本机显卡渲染，账号和机型授权需要联网。
 
+桌面端内置「风洞信使 / aero pilot」入口，可在同一窗口切换固定翼 / 旋翼风洞；风洞通道采用设备绑定动态加密票据（RSA-OAEP + AES-256-CBC + HMAC-SHA256，30 秒轮换，服务端逐请求校验）。
+
 [下载 Windows 64 位安装包](https://github.com/junma4597-ctrl/AERORA-Desktop/releases/download/v1.0.0/AERORA-Setup-1.0.0.exe) · [版本说明与校验文件](https://github.com/junma4597-ctrl/AERORA-Desktop/releases/tag/v1.0.0)
 
 ## 安装与启动
